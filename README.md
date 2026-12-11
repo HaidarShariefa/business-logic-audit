@@ -147,6 +147,8 @@ It starts with a top-5 list, ends with a table sorted by severity, and includes 
 
 Run the audit, then compare with [demo/EXPECTED_FINDINGS.md](demo/EXPECTED_FINDINGS.md). The demo also has a few correctly written paths on purpose (a server-side price quote, an atomic credit payment, a one-time gift card, a verified webhook signature), and a good audit marks those SAFE.
 
+Then try [demo-secure/](demo-secure/), the same shop with every bug fixed (integer cents, atomic database steps, a ledger, a verified and replay-proof webhook) and a test suite that fires parallel requests at it. A good audit finds no Critical or High issue there and does not invent one. It will still report a few honest Low items and questions about your business rules. See [demo-secure/EXPECTED_RESULTS.md](demo-secure/EXPECTED_RESULTS.md).
+
 ## After the report: fix, one issue at a time
 
 Paste [prompts/fix.md](prompts/fix.md). It fixes one issue per round, shows the diff, adds a test that proves the abuse no longer works, never commits, and never rotates keys for you. Say "next" after each fix.

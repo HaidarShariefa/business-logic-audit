@@ -1,0 +1,16 @@
+{
+  "name": "demo-ticket-shop-secure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo app with fake data.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "4.22.3"
+  }
+}
