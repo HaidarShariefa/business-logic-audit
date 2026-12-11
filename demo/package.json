@@ -1,0 +1,11 @@
+{
+  "name": "demo-ticket-shop",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Demo app with fake data.",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
